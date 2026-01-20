@@ -1,0 +1,23 @@
+# NOAA APT Weather Satellite Receiver
+# Install with: pip install -r requirements.txt
+
+# RTL-SDR interface
+pyrtlsdr>=0.2.93
+
+# Required for pyrtlsdr on Python 3.12+
+setuptools
+
+# Signal processing
+numpy>=1.21.0
+scipy>=1.7.0
+
+# Image processing and visualization
+matplotlib>=3.5.0
+Pillow>=9.0.0
+
+# Satellite pass prediction
+skyfield>=1.45
+
+# GPU acceleration (Apple Silicon only - optional)
+# Install separately with: pip install mlx
+# mlx>=0.5.0
